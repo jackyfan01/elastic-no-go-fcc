@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the concept DOI below."
+title: "Elastic no-go FCC: replication code and certificates"
+authors:
+  - name: "JackyFan"
+license: CC-BY-4.0
+doi: 10.5281/zenodo.24912104
+date-released: "2026-12-07"
+version: 1.0.1

@@ -51,3 +51,9 @@ The two-line algebra behind the theorem (paper Appendix B):
 - Central-force fcc lattices only; non-central (Cosserat/multipole) media are outside the theorem.
 - The 1/3 no-go is a structural (source–propagator) argument, not a numerical fit.
 - These certificates verify the algebra; they do not constitute an external peer review.
+
+## Citation and archive
+
+Concept DOI (stable, resolves to the latest archived version): [10.5281/zenodo.24912104](https://doi.org/10.5281/zenodo.24912104).
+
+The archived snapshot v1.0.1 contains README, MANIFEST.sha256, CITATION.cff and all scripts.
